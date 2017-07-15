@@ -7,6 +7,7 @@ Welcome to the gridstackr wiki!
       <div class="grid-stack-item-content ui-draggable-handle">
         ...
       </div> <!-- .grid-stack-item-content -->
+      <div class="ui-resizable-handle ui-resizable-se ui-icon ui-icon-gripsmall-diagonal-se" style="..."></div>
     </div> <!-- .grid-stack-item -->
   </div> <!-- .grid-stack -->
 </div> <!-- .gridstackr -->
